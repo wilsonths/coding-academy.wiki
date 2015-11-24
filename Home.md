@@ -1,4 +1,4 @@
-<img src="images/banner.jpeg" style="width: 100%;"/>
+[[images/banner.jpeg]]
 
 Welcome to the this coding tutorials. Our goal is to provide resources (including content and community) to help you to learn to code.
 
@@ -32,6 +32,6 @@ Choose a learning path below.
 
 You want to learn
 
-* [iOS app](ios-app.md)
-* [Android app](android-app.md)
-* [Web app](webapp.md)
+* [[iOS app|ios-app]]
+* [[Android app|android-app]]
+* [[Web app|webapp]]
