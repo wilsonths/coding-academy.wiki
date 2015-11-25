@@ -4,7 +4,7 @@ This tutorial helps you to build an Android app (from setting up the development
 Stay tuned
 
 # Prerequisites
-* [[Learning Git||Git]]
+* [[Learning Git|Git]]
 
 # Setting Up Development Environment
 To develop Android apps, you will need to install a development tool called Android Studio. If you haven't done so, please install it. [Download link](http://developer.android.com/sdk/index.html).

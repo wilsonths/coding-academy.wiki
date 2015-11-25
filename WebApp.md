@@ -4,7 +4,7 @@ This tutorial helps you to build an web app (from setting up the development env
 Stay tuned
 
 # Prerequisites
-* [[Learning Git||Git]]
+* [[Learning Git|Git]]
 
 #Technologies
 Web app involves a lot of technologies. To make your life easier, we assume the following technologies will be used
