@@ -5,9 +5,11 @@ Stay tuned
 
 # Prerequisites
 * You must have a Mac (Macbook or iMac, etc.) because the development tool is only available on Mac
+* [[Learning Git||Git]]
 
 # Setting Up Development Environment
 First thing first, assume that you have a mac. All you need to develop an iOS app is a development tool called **XCode**. Please install xCode if you haven't done so.
+
 
 # Building Hello World App
 You can follow the tutorial [here](http://www.appcoda.com/hello-world-build-your-first-iphone-app/) to build a hello world app.
