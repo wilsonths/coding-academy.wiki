@@ -1,5 +1,8 @@
 This tutorial helps you to build an iOS app (from setting up the development environment to submitting the app to AppStore).
 
+#Community and Mentoring
+Stay tuned
+
 # Prerequisites
 * You must have a Mac (Macbook or iMac, etc.) because the development tool is only available on Mac
 
@@ -16,45 +19,51 @@ You may probably find out that iOS app are written in different languages, i.e. 
 
 Swift is a new language published by Apple which is expected to be simplier but more powerful than the original Objective-C.
 
-However, we suggest to learn Objective-C first because
+However, it's still worthwhile to learn Objective-C (at least be able to understand Objective-C code) because Objective-C is still being used in many libraries.
 
-* Objective-C is still being used in many libraries, so at least you need to understand Objective-C if you choose Swift as your primary language
-* Swift is still changing quite rapidly so you may need to keep up with it
-* It should be rather easy to learn Swift after you've learned Objective-C
+So our suggestions are
 
-# Learning the Basics of Objective-C/Swift
+* Learn Swift as primary language
+* Learn Objective-C so that you can have a better understanding of third-party libraries
 
-As we suggested, you can Objective-C first. But it's up to you to learn Swift.
+# Learning the Basics
 
-You may learn the basics of the language first. The purpose is to understand what the language can do. You may not 100% understand the content and no one can but the important thing is to have a concept so that you can come back to visit it again when you develop app.
+The purpose is to understand what iOS app development is about. You may not 100% understand the content and no one can but the important thing is to have a concept so that you can come back to visit it again when you develop app.
 
-##Objective-C
+[Official iOS App Tutorial (Swift)] (https://developer.apple.com/library/prerelease/ios/referencelibrary/GettingStarted/DevelopiOSAppsSwift/index.html#//apple_ref/doc/uid/TP40015214-CH2-SW1)
 
-[Official doc](https://developer.apple.com/library/mac/documentation/Cocoa/Conceptual/ProgrammingWithObjectiveC/Introduction/Introduction.html)
+[Objective-C Tutorial](http://www.tutorialspoint.com/objective_c/)
 
-[Tutorial](http://www.tutorialspoint.com/objective_c/)
+[Swift Tutorial](http://www.tutorialspoint.com/swift/)
 
-##Swift
-
-[Official doc](https://developer.apple.com/library/prerelease/ios/documentation/Swift/Conceptual/Swift_Programming_Language/index.html#//apple_ref/doc/uid/TP40014097-CH3-ID0)
-
-[Tutorial](http://www.tutorialspoint.com/swift/)
 
 #Let's Build Some Apps
 After understand (maybe not?) the theory shown in the above sections, you need to build real stuff. We have a lot of hands-on exercises for you.
 
-##TODO List App
-Coming soon
-
 ##Temperature Converter App
-Coming soon
+[Tutorial (Objective-C)](http://programminggenin.blogspot.hk/2012/12/ios-first-app-temperature-conversion.html)
+
+##Calculator App
+[Tutorial (Objective-C)](http://tutorialmode.com/ios/building-an-ios-calculator/)
+
+##Tip Calculator
+[Tutorial (Swift)](http://www.raywenderlich.com/115279/swift-2-tutorial-part-2-a-simple-ios-app)
+
+##TODO List App
+[Tutorial (Objective-C)](https://github.com/mrshyi/RoadMapiOS)
+
+[Tutorial (Swift)](http://shivanarrthine.com/developing-a-to-do-app-for-ios-using-swift/)
+
 
 ##And More...
 Coming soon
 
 #Submitting the App to AppStore
-Coming soon
+[Official doc](https://developer.apple.com/library/ios/documentation/IDEs/Conceptual/AppDistributionGuide/SubmittingYourApp/SubmittingYourApp.html)
 
-#Community and Mentoring
-Stay tuned
+In short, you need to
 
+* Have an Apple developer account which cost you at least US$199/year
+* Tested the app on real device
+* Handle certificates stuff which is used to sign your app
+* Submit to AppStore for review. The review normally takes you 1 or 2 weeks.
