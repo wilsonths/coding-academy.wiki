@@ -1,7 +1,9 @@
 This tutorial helps you to build an Android app (from setting up the development environment to submitting the app to Google Play Store).
 
 #Community and Mentoring
-Stay tuned
+Join our community now! You will find other learners and experienced developers here. You can ask questions when you encounter problems. Also, mentors can help you with your learning.
+
+[[Click to join|Community]].
 
 # Prerequisites
 * [[Learning Git|Git]]

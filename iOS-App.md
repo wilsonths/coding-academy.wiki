@@ -1,7 +1,9 @@
 This tutorial helps you to build an iOS app (from setting up the development environment to submitting the app to AppStore).
 
 #Community and Mentoring
-Stay tuned
+Join our community now! You will find other learners and experienced developers here. You can ask questions when you encounter problems. Also, mentors can help you with your learning.
+
+[[Click to join|Community]].
 
 # Prerequisites
 * You must have a Mac (Macbook or iMac, etc.) because the development tool is only available on Mac

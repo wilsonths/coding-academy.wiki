@@ -1,7 +1,9 @@
 This tutorial helps you to build an web app (from setting up the development environment to deploy the web app on cloud server)
 
 #Community and Mentoring
-Stay tuned
+Join our community now! You will find other learners and experienced developers here. You can ask questions when you encounter problems. Also, mentors can help you with your learning.
+
+[[Click to join|Community]].
 
 # Prerequisites
 * [[Learning Git|Git]]
