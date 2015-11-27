@@ -4,4 +4,5 @@ Join our community now! You will find other learners and experienced developers 
 
 Our community is invitation only and only available in Hong Kong.
 
-Please email to code.academy.hk@gmail.com to make a request.
+Please complete the following survey and leave your email. We will notify you later. Thanks.
+https://docs.google.com/forms/d/1D5_v4vCJ4XvmnLbaiyok7G5O2jXwe06KVVSjuxdemas/viewform
