@@ -20,8 +20,7 @@ Web app involves a lot of technologies. To make your life easier, we assume the 
   * Node.js
   * Express
 * Cloud services
-  * Parse
-  * Heroku
+  * Parse+Heroku
 
 Other technologies you may take a look at which is not the focus of this tutorial
 
@@ -45,15 +44,13 @@ The purpose is to understand what web app development is about. You may not 100%
 
 [Node.js Tutorial](http://www.tutorialspoint.com/nodejs/)
 
-[Parse Web Hosting](https://parse.com/docs/cloudcode/guide#hosting)
-
-[Heroku Node.js Get Started](https://devcenter.heroku.com/articles/getting-started-with-nodejs#introduction)
+[Host server code using Parse+Heroku](https://parse.com/docs/cloudcode/guide#command-line-heroku)
 
 #Let's Build Some Apps
 After understand (maybe not?) the theory shown in the above sections, you need to build real stuff. We have a lot of hands-on exercises for you.
 
 ##Temperature Converter App
-[Tutorial](http://www.w3schools.com/js/tryit.asp?filename=tryjs_celsius)
+[[Details|Temperature-Converter-Web-App]]
 
 ##Calculator App
 [Tutorial](https://www.codecademy.com/courses/web-intermediate-en-jfhjJ/0/2)
