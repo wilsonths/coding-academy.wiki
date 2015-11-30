@@ -44,12 +44,13 @@ The purpose is to understand what iOS app development is about. You may not 100%
 #Let's Build Some Apps
 After understand (maybe not?) the theory shown in the above sections, you need to build real stuff. We have a lot of hands-on exercises for you.
 
-## Coming soon
+##Temperature Converter App
+[[Details|Temperature-Converter-iOS-App]]
+
+##And More...
+Coming soon
 
 #App Examples (from Others)
-
-##Temperature Converter App
-[Tutorial (Objective-C)](http://programminggenin.blogspot.hk/2012/12/ios-first-app-temperature-conversion.html)
 
 ##Calculator App
 [Tutorial (Objective-C)](http://tutorialmode.com/ios/building-an-ios-calculator/)
