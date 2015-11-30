@@ -44,6 +44,10 @@ The purpose is to understand what iOS app development is about. You may not 100%
 #Let's Build Some Apps
 After understand (maybe not?) the theory shown in the above sections, you need to build real stuff. We have a lot of hands-on exercises for you.
 
+## Coming soon
+
+#App Examples (from Others)
+
 ##Temperature Converter App
 [Tutorial (Objective-C)](http://programminggenin.blogspot.hk/2012/12/ios-first-app-temperature-conversion.html)
 
@@ -58,9 +62,6 @@ After understand (maybe not?) the theory shown in the above sections, you need t
 
 [Tutorial (Swift)](http://shivanarrthine.com/developing-a-to-do-app-for-ios-using-swift/)
 
-
-##And More...
-Coming soon
 
 #Submitting the App to AppStore
 [Official doc](https://developer.apple.com/library/ios/documentation/IDEs/Conceptual/AppDistributionGuide/SubmittingYourApp/SubmittingYourApp.html)
