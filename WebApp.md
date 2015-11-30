@@ -52,6 +52,11 @@ After understand (maybe not?) the theory shown in the above sections, you need t
 ##Temperature Converter App
 [[Details|Temperature-Converter-Web-App]]
 
+##And More...
+Coming soon
+
+#App Examples (from Others)
+
 ##Calculator App
 [Tutorial](https://www.codecademy.com/courses/web-intermediate-en-jfhjJ/0/2)
 
@@ -64,6 +69,3 @@ After understand (maybe not?) the theory shown in the above sections, you need t
 ##Simple Blog App
 [Tutorial](https://github.com/ParsePlatform/AnyBlog)
 
-
-##And More...
-Coming soon
