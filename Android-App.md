@@ -31,12 +31,12 @@ Android app is written in Java. If you don't have any knowledge about Java, it i
 #Let's Build Some Apps
 After understand (maybe not?) the theory shown in the above sections, you need to build real stuff. We have a lot of hands-on exercises for you.
 
+##Temperature Converter App
+[[Details|Temperature-Converter-Android-App]]
+
 ##Coming Soon
 
 #App Examples (from Others)
-
-##Temperature Converter App
-[Tutorial](http://www.vogella.com/tutorials/Android/article.html#tutorialtemperature)
 
 ##Calculator App
 [Tutorial](http://mrbool.com/android-calculator-tutorial-creating-an-calculator-app/30315)
