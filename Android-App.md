@@ -31,6 +31,10 @@ Android app is written in Java. If you don't have any knowledge about Java, it i
 #Let's Build Some Apps
 After understand (maybe not?) the theory shown in the above sections, you need to build real stuff. We have a lot of hands-on exercises for you.
 
+##Coming Soon
+
+#App Examples (from Others)
+
 ##Temperature Converter App
 [Tutorial](http://www.vogella.com/tutorials/Android/article.html#tutorialtemperature)
 
@@ -42,10 +46,6 @@ After understand (maybe not?) the theory shown in the above sections, you need t
 
 ##TODO List App
 [Tutorial](http://www.sitepoint.com/starting-android-development-creating-todo-app/)
-
-
-##And More...
-Coming soon
 
 #Submitting the App to Play Store
 [Official doc](http://developer.android.com/distribute/tools/launch-checklist.html)
