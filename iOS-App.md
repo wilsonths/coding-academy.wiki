@@ -47,21 +47,27 @@ After understand (maybe not?) the theory shown in the above sections, you need t
 ##Temperature Converter App
 [[Details|Temperature-Converter-iOS-App]]
 
+##TODO List App (Standalone)
+Coming soon
+
+##TODO List App (Cloud-based)
+Coming soon
+
+##QR Scanner
+Coming Soon
+
 ##And More...
 Coming soon
 
 #App Examples (from Others)
 
-##Calculator App
-[Tutorial (Objective-C)](http://tutorialmode.com/ios/building-an-ios-calculator/)
-
-##Tip Calculator
-[Tutorial (Swift)](http://www.raywenderlich.com/115279/swift-2-tutorial-part-2-a-simple-ios-app)
-
-##TODO List App
-[Tutorial (Objective-C)](https://github.com/mrshyi/RoadMapiOS)
-
-[Tutorial (Swift)](http://shivanarrthine.com/developing-a-to-do-app-for-ios-using-swift/)
+* Calculator App
+  * [Tutorial (Objective-C)](http://tutorialmode.com/ios/building-an-ios-calculator/)
+* Tip Calculator
+  * [Tutorial (Swift)](http://www.raywenderlich.com/115279/swift-2-tutorial-part-2-a-simple-ios-app)
+* TODO List App
+  * [Tutorial (Objective-C)](https://github.com/mrshyi/RoadMapiOS)
+  * [Tutorial (Swift)](http://shivanarrthine.com/developing-a-to-do-app-for-ios-using-swift/)
 
 
 #Submitting the App to AppStore

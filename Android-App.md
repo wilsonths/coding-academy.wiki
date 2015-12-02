@@ -34,18 +34,26 @@ After understand (maybe not?) the theory shown in the above sections, you need t
 ##Temperature Converter App
 [[Details|Temperature-Converter-Android-App]]
 
-##Coming Soon
+##TODO List App (Standalone)
+Coming Soon
+
+##TODO List App (Cloud-based)
+Coming Soon
+
+##QR Scanner
+Coming Soon
+
+##And More...
+Coming Soon
 
 #App Examples (from Others)
 
-##Calculator App
-[Tutorial](http://mrbool.com/android-calculator-tutorial-creating-an-calculator-app/30315)
-
-##Tip Calculator
-[Tutorial](http://android.orthus.net/?p=1)
-
-##TODO List App
-[Tutorial](http://www.sitepoint.com/starting-android-development-creating-todo-app/)
+* Calculator App
+  * [Tutorial](http://mrbool.com/android-calculator-tutorial-creating-an-calculator-app/30315)
+* Tip Calculator
+  * [Tutorial](http://android.orthus.net/?p=1)
+* TODO List App
+  * [Tutorial](http://www.sitepoint.com/starting-android-development-creating-todo-app/)
 
 #Submitting the App to Play Store
 [Official doc](http://developer.android.com/distribute/tools/launch-checklist.html)

@@ -52,20 +52,23 @@ After understand (maybe not?) the theory shown in the above sections, you need t
 ##Temperature Converter App
 [[Details|Temperature-Converter-Web-App]]
 
+##QR Code Generator
+Coming Soon
+
+##TODO List (Cloud-based)
+Coming Soon
+
 ##And More...
 Coming soon
 
 #App Examples (from Others)
 
-##Calculator App
-[Tutorial](https://www.codecademy.com/courses/web-intermediate-en-jfhjJ/0/2)
-
-##Tip Calculator
-[Tutorial](http://jsfiddle.net/swiftcoder/TcdXg/)
-
-##TODO List App
-[Tutorial](https://parse.com/tutorials/todo-app-with-javascript)
-
-##Simple Blog App
-[Tutorial](https://github.com/ParsePlatform/AnyBlog)
+* Calculator App
+  * [Tutorial](https://www.codecademy.com/courses/web-intermediate-en-jfhjJ/0/2)
+* Tip Calculator
+  * [Tutorial](http://jsfiddle.net/swiftcoder/TcdXg/)
+* TODO List App
+  * [Tutorial](https://parse.com/tutorials/todo-app-with-javascript)
+* Simple Blog App
+  * [Tutorial](https://github.com/ParsePlatform/AnyBlog)
 
